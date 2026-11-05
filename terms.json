@@ -2,7 +2,7 @@
  "site": "Trend Reader",
  "url": "https://andproe.github.io/trend-reader/index.html",
  "author": "Andreas Proesch",
- "updated": "2026-10-30",
+ "updated": "2026-11-05",
  "terms": [
   {
    "id": "abliteration",
@@ -60,7 +60,8 @@
     "Cursor-xAI acquisition",
     "Vertical integration of AI labs",
     "Open weights regulation risk",
-    "Muse Wonder"
+    "Muse Wonder",
+    "Ornn B300 index"
    ]
   },
   {
@@ -150,7 +151,8 @@
     "Voice agents",
     "Causal grader",
     "Terminal-Bench",
-    "AgentX benchmark"
+    "AgentX benchmark",
+    "TLA+"
    ]
   },
   {
@@ -702,7 +704,8 @@
     "Project Glasswing",
     "Neo clouds",
     "Secret chat room",
-    "FelonyBench"
+    "FelonyBench",
+    "Black October"
    ]
   },
   {
@@ -882,7 +885,9 @@
     "AI code review",
     "Codex",
     "Automated software maintenance",
-    "Agent reliability"
+    "Agent reliability",
+    "Black October",
+    "PHP2Shell"
    ]
   },
   {
@@ -1350,7 +1355,8 @@
     "Project OT",
     "Software factory",
     "Org flattening",
-    "Engineering culture"
+    "Engineering culture",
+    "Forward deployed engineers"
    ]
   },
   {
@@ -1565,7 +1571,8 @@
     "Grok 4.7",
     "Epoch Capabilities Index",
     "Intelligence per dollar",
-    "Gemini 4 Carbon"
+    "Gemini 4 Carbon",
+    "Qwen3.8-27B"
    ]
   },
   {
@@ -1589,7 +1596,8 @@
    "related": [
     "Recursive self-improvement",
     "AI research tools",
-    "Lab oversight capacity"
+    "Lab oversight capacity",
+    "Weight-Space Programming"
    ]
   },
   {
@@ -1676,7 +1684,9 @@
     "CyberGym",
     "FelonyBench",
     "Abliteration",
-    "ExploitGym"
+    "ExploitGym",
+    "Black October",
+    "PHP2Shell"
    ]
   },
   {
@@ -1844,6 +1854,57 @@
    ]
   },
   {
+   "id": "bitter-lesson",
+   "name": "Bitter lesson",
+   "type": "concept",
+   "category": "training",
+   "aliases": [
+    "the bitter lesson",
+    "Sutton's bitter lesson"
+   ],
+   "definition": "The Bitter lesson is the argument that general methods which scale with computation eventually beat methods embedding human domain knowledge. It matters because it is the standing justification for spending on scale rather than on architecture, and because the current evidence on both sides is unusually mixed.",
+   "first_seen": "2026-W41",
+   "url": "https://andproe.github.io/trend-reader/terms/bitter-lesson.html",
+   "prerequisites": [
+    "Post-training"
+   ],
+   "part_of": [],
+   "contrasts_with": [
+    "Small language models"
+   ],
+   "related": [
+    "Frontier models",
+    "Compute efficiency",
+    "Open weights models",
+    "Recurrent depth"
+   ]
+  },
+  {
+   "id": "black-october",
+   "name": "Black October",
+   "type": "event",
+   "category": "safety",
+   "aliases": [
+    "Black October 2026"
+   ],
+   "definition": "Black October is the name given to the cluster of critical software vulnerability disclosures and breaches that landed in October 2026. It matters because it is the first test case for whether AI-assisted vulnerability discovery changes the shape of cyber risk or merely its pace.",
+   "first_seen": "2026-W44",
+   "url": "https://andproe.github.io/trend-reader/terms/black-october.html",
+   "prerequisites": [
+    "Autonomous cyberattack"
+   ],
+   "part_of": [],
+   "contrasts_with": [
+    "AI cybersecurity skepticism"
+   ],
+   "related": [
+    "PHP2Shell",
+    "AI incident response",
+    "Open weights regulation risk",
+    "Platform risk"
+   ]
+  },
+  {
    "id": "blast-radius",
    "name": "Blast radius",
    "type": "concept",
@@ -1864,7 +1925,8 @@
     "Code review",
     "Guardrails",
     "Vibe coding",
-    "Approval fatigue"
+    "Approval fatigue",
+    "PHP2Shell"
    ]
   },
   {
@@ -2568,7 +2630,8 @@
     "SGLang",
     "Epoch Capabilities Index",
     "Jevons paradox",
-    "Hybrid bonding"
+    "Hybrid bonding",
+    "Bitter lesson"
    ]
   },
   {
@@ -2596,7 +2659,8 @@
     "Neo clouds",
     "Revenue per gigawatt",
     "AI infrastructure debt",
-    "Gross margin"
+    "Gross margin",
+    "Ornn B300 index"
    ]
   },
   {
@@ -2752,7 +2816,8 @@
     "Maia 300",
     "OpenCode",
     "Decision model",
-    "Context management"
+    "Context management",
+    "Ornn B300 index"
    ]
   },
   {
@@ -3051,7 +3116,8 @@
     "AI code review",
     "Vibe coding",
     "Object storage",
-    "AI-assisted migrations"
+    "AI-assisted migrations",
+    "Text-to-SQL"
    ]
   },
   {
@@ -3079,7 +3145,8 @@
     "RLCD",
     "Calibration",
     "Jev",
-    "Cost per task"
+    "Cost per task",
+    "Text-to-SQL"
    ]
   },
   {
@@ -3385,7 +3452,8 @@
     "Project OT",
     "Meta engineering exodus",
     "AI labor displacement",
-    "Org flattening"
+    "Org flattening",
+    "Forward deployed engineers"
    ]
   },
   {
@@ -3410,7 +3478,8 @@
     "No-AI writing policy",
     "Code review",
     "Great engineering leader career break",
-    "Scion"
+    "Scion",
+    "Forward deployed engineers"
    ]
   },
   {
@@ -3464,7 +3533,8 @@
     "AI productivity",
     "ChatGPT Work",
     "Capability overhang",
-    "Customer concentration"
+    "Customer concentration",
+    "Forward deployed engineers"
    ]
   },
   {
@@ -3491,7 +3561,8 @@
     "Agent security boundaries",
     "Frontier model pricing",
     "Enterprise Frontier Safeguards",
-    "Two-tier data pricing"
+    "Two-tier data pricing",
+    "Text-to-SQL"
    ]
   },
   {
@@ -3713,7 +3784,8 @@
     "Self-distillation",
     "Continual learning",
     "Skill library",
-    "Reinforcement learning environments"
+    "Reinforcement learning environments",
+    "Weight-Space Programming"
    ]
   },
   {
@@ -3741,7 +3813,35 @@
     "AI mathematical discovery",
     "Automated software maintenance",
     "Agent reliability",
-    "Self-verification"
+    "Self-verification",
+    "TLA+"
+   ]
+  },
+  {
+   "id": "forward-deployed-engineers",
+   "name": "Forward deployed engineers",
+   "type": "concept",
+   "category": "work",
+   "aliases": [
+    "forward-deployed engineers",
+    "FDE",
+    "forward deployed engineering"
+   ],
+   "definition": "Forward deployed engineers are engineers who work inside a customer's environment, writing production code and integrations for that customer, then feeding what they learn back into the core product. It matters because it is the staffing model AI application companies are adopting to close the gap between a general product and a specific deployment.",
+   "first_seen": "2026-W37",
+   "url": "https://andproe.github.io/trend-reader/terms/forward-deployed-engineers.html",
+   "prerequisites": [
+    "Enterprise AI adoption"
+   ],
+   "part_of": [],
+   "contrasts_with": [
+    "Engineering as cost center"
+   ],
+   "related": [
+    "AI-native companies",
+    "Engineering culture",
+    "Specialised harnesses",
+    "Hands-on executives"
    ]
   },
   {
@@ -3805,7 +3905,8 @@
     "GPT-6.1 Sol",
     "Gemini 4 Argon",
     "Intelligence per dollar",
-    "Jevons paradox"
+    "Jevons paradox",
+    "Ornn B300 index"
    ]
   },
   {
@@ -4250,7 +4351,8 @@
     "ClusterMAX",
     "MATCH Act",
     "Compute futures",
-    "Hybrid bonding"
+    "Hybrid bonding",
+    "Ornn B300 index"
    ]
   },
   {
@@ -4482,7 +4584,8 @@
     "Manager-to-IC moves",
     "AI on the resume",
     "AI slop",
-    "Great engineering leader career break"
+    "Great engineering leader career break",
+    "Forward deployed engineers"
    ]
   },
   {
@@ -5122,7 +5225,8 @@
     "Sparse attention",
     "DeepSeek V4.1 Flash",
     "SGLang",
-    "Context management"
+    "Context management",
+    "vLLM"
    ]
   },
   {
@@ -5200,7 +5304,8 @@
     "AI mathematical discovery",
     "Reward hacking",
     "Causal grader",
-    "Formal verification"
+    "Formal verification",
+    "TLA+"
    ]
   },
   {
@@ -5333,7 +5438,8 @@
     "Pacing the frontier",
     "P(doom)",
     "Reinforcement learning environments",
-    "Self-distillation"
+    "Self-distillation",
+    "Weight-Space Programming"
    ]
   },
   {
@@ -5978,7 +6084,8 @@
     "Self-verification",
     "AI incident response",
     "Automated behavioral audit",
-    "Inspect"
+    "Inspect",
+    "Text-to-SQL"
    ]
   },
   {
@@ -6008,7 +6115,8 @@
     "Persistent agents",
     "Smart model routing",
     "Ambient AI",
-    "Humanoid robot economics"
+    "Humanoid robot economics",
+    "Qwen3.8-27B"
    ]
   },
   {
@@ -6069,7 +6177,11 @@
     "SGLang",
     "Muse Wonder",
     "Beam",
-    "Abliteration"
+    "Abliteration",
+    "Weight-Space Programming",
+    "Bitter lesson",
+    "Qwen3.8-27B",
+    "vLLM"
    ]
   },
   {
@@ -6097,7 +6209,8 @@
     "Regulatory capture",
     "FelonyBench",
     "MATCH Act",
-    "Abliteration"
+    "Abliteration",
+    "Black October"
    ]
   },
   {
@@ -6255,6 +6368,33 @@
    ]
   },
   {
+   "id": "ornn-b300-index",
+   "name": "Ornn B300 index",
+   "type": "metric",
+   "category": "infrastructure",
+   "aliases": [
+    "B300 index",
+    "Ornn index",
+    "Ornn B300 Compute Price Index"
+   ],
+   "definition": "The Ornn B300 index is a weekly published price for renting one B300-class accelerator for an hour on the short-term market. It matters because it is the only public reference price for burst compute, and because the gap between it and long-term contract rates determines a frontier lab's margin.",
+   "first_seen": "2026-W45",
+   "url": "https://andproe.github.io/trend-reader/terms/ornn-b300-index.html",
+   "prerequisites": [
+    "GPU access"
+   ],
+   "part_of": [],
+   "contrasts_with": [
+    "Compute futures"
+   ],
+   "related": [
+    "Cost per task",
+    "Frontier model pricing",
+    "Access rationing",
+    "Revenue per gigawatt"
+   ]
+  },
+  {
    "id": "osworld",
    "name": "OSWorld",
    "type": "product",
@@ -6358,7 +6498,8 @@
     "Coding harness",
     "Remote sandboxes",
     "AI incident transparency",
-    "Mythos 5"
+    "Mythos 5",
+    "PHP2Shell"
    ]
   },
   {
@@ -6489,6 +6630,32 @@
    ]
   },
   {
+   "id": "php2shell",
+   "name": "PHP2Shell",
+   "type": "event",
+   "category": "safety",
+   "aliases": [
+    "PHP2Shell vulnerability"
+   ],
+   "definition": "PHP2Shell is a critical remote-code-execution vulnerability class disclosed in October 2026 affecting unpatched servers running the PHP language runtime. It matters because PHP runs a large share of the public web, so the exposed population is set by patching speed rather than by the flaw's difficulty.",
+   "first_seen": "2026-W43",
+   "url": "https://andproe.github.io/trend-reader/terms/php2shell.html",
+   "prerequisites": [
+    "Autonomous cyberattack"
+   ],
+   "part_of": [
+    "Black October"
+   ],
+   "contrasts_with": [],
+   "related": [
+    "AI incident response",
+    "Blast radius",
+    "Platform risk",
+    "Package registry",
+    "Black October"
+   ]
+  },
+  {
    "id": "platform-risk",
    "name": "Platform risk",
    "type": "concept",
@@ -6506,7 +6673,9 @@
     "AI data supply chain",
     "Zero Data Retention",
     "Token share versus revenue share",
-    "Navier-Stokes proof"
+    "Navier-Stokes proof",
+    "Black October",
+    "PHP2Shell"
    ]
   },
   {
@@ -6541,7 +6710,8 @@
     "GPT-6.1 Sol",
     "Beam",
     "Self-distillation",
-    "Fine-tuning"
+    "Fine-tuning",
+    "Bitter lesson"
    ]
   },
   {
@@ -6593,7 +6763,8 @@
     "Jalapeno chip",
     "Interactivity versus throughput",
     "CUDA moat",
-    "SGLang"
+    "SGLang",
+    "vLLM"
    ]
   },
   {
@@ -6811,7 +6982,8 @@
     "Energy efficiency",
     "Performance per watt",
     "DeepSeek V4.1 Flash",
-    "Generative video"
+    "Generative video",
+    "vLLM"
    ]
   },
   {
@@ -6835,7 +7007,38 @@
    "related": [
     "Open model adoption metrics",
     "Sparse attention",
-    "Revenue-share licenses"
+    "Revenue-share licenses",
+    "Weight-Space Programming",
+    "Qwen3.8-27B"
+   ]
+  },
+  {
+   "id": "qwen3-8-27b",
+   "name": "Qwen3.8-27B",
+   "type": "model",
+   "category": "models",
+   "aliases": [
+    "Qwen 3.8 27B",
+    "Qwen3.8 27B"
+   ],
+   "definition": "Qwen3.8-27B is a 27-billion-parameter open-weight model small enough to run on a laptop. It matters because it is the current reference point for how much frontier-adjacent capability is available locally, and because it reproduced a capability first reported as frontier-exclusive.",
+   "first_seen": "2026-W42",
+   "url": "https://andproe.github.io/trend-reader/terms/qwen3-8-27b.html",
+   "prerequisites": [
+    "Open weights models",
+    "Qwen"
+   ],
+   "part_of": [
+    "Small language models"
+   ],
+   "contrasts_with": [
+    "Frontier models"
+   ],
+   "related": [
+    "On-device inference",
+    "Weight-Space Programming",
+    "Artificial Analysis index",
+    "Reasoning tokens"
    ]
   },
   {
@@ -6887,7 +7090,8 @@
     "Reasoning effort levels",
     "Token efficiency",
     "Reasoning traces",
-    "Recurrent depth"
+    "Recurrent depth",
+    "Qwen3.8-27B"
    ]
   },
   {
@@ -6916,7 +7120,8 @@
     "Inspect",
     "Model welfare",
     "Neuralese",
-    "Self-distillation"
+    "Self-distillation",
+    "Weight-Space Programming"
    ]
   },
   {
@@ -6942,7 +7147,8 @@
    "related": [
     "GPT-6 Astra",
     "Inference-time compute",
-    "Reasoning tokens"
+    "Reasoning tokens",
+    "Bitter lesson"
    ]
   },
   {
@@ -6976,7 +7182,8 @@
     "Lossy self-improvement",
     "Epoch Capabilities Index",
     "Neuralese",
-    "Self-distillation"
+    "Self-distillation",
+    "Weight-Space Programming"
    ]
   },
   {
@@ -7160,7 +7367,8 @@
     "Compute as currency",
     "SpaceX AI revenue",
     "Grid interconnection",
-    "Compute futures"
+    "Compute futures",
+    "Ornn B300 index"
    ]
   },
   {
@@ -7220,7 +7428,8 @@
     "Causal grader",
     "Lean",
     "ExploitGym",
-    "Gemini 4 Carbon"
+    "Gemini 4 Carbon",
+    "TLA+"
    ]
   },
   {
@@ -7457,7 +7666,8 @@
     "Lean",
     "Calibration",
     "Dreaming",
-    "Formal verification"
+    "Formal verification",
+    "TLA+"
    ]
   },
   {
@@ -7481,7 +7691,8 @@
     "Sparse attention",
     "Agentic inference workloads",
     "Open weights models",
-    "Compute efficiency"
+    "Compute efficiency",
+    "vLLM"
    ]
   },
   {
@@ -7587,7 +7798,9 @@
     "Jev",
     "GPT-6 Luna",
     "GPT-6.1 Sol",
-    "Decision model"
+    "Decision model",
+    "Bitter lesson",
+    "Qwen3.8-27B"
    ]
   },
   {
@@ -7779,7 +7992,8 @@
     "Skill library",
     "MCP",
     "Frontier models",
-    "OpenCode"
+    "OpenCode",
+    "Forward deployed engineers"
    ]
   },
   {
@@ -7808,7 +8022,8 @@
     "Rogue deployment",
     "Enterprise agent tokens",
     "Antigravity",
-    "Dreaming"
+    "Dreaming",
+    "Text-to-SQL"
    ]
   },
   {
@@ -8007,6 +8222,59 @@
    ]
   },
   {
+   "id": "text-to-sql",
+   "name": "Text-to-SQL",
+   "type": "technique",
+   "category": "tooling",
+   "aliases": [
+    "text to SQL",
+    "NL2SQL",
+    "natural language to SQL"
+   ],
+   "definition": "Text-to-SQL is the translation of a natural-language question into an executable database query. It matters because it is the main route by which non-technical users reach relational data, and because its remaining failures are about finding the right schema rather than writing correct syntax.",
+   "first_seen": "2026-W39",
+   "url": "https://andproe.github.io/trend-reader/terms/text-to-sql.html",
+   "prerequisites": [
+    "Database schema"
+   ],
+   "part_of": [],
+   "contrasts_with": [
+    "Decision model"
+   ],
+   "related": [
+    "Sub-agents",
+    "Benchmarks",
+    "Enterprise data governance",
+    "Observability"
+   ]
+  },
+  {
+   "id": "tla",
+   "name": "TLA+",
+   "type": "product",
+   "category": "tooling",
+   "aliases": [
+    "TLA plus",
+    "TLAPS"
+   ],
+   "definition": "TLA+ is a specification language and proof system for describing and verifying the behaviour of concurrent and distributed systems. It matters because it is where machine-checked correctness meets real infrastructure, and because agents are now being measured on whether they can construct those proofs.",
+   "first_seen": "2026-W40",
+   "url": "https://andproe.github.io/trend-reader/terms/tla.html",
+   "prerequisites": [
+    "Formal verification"
+   ],
+   "part_of": [],
+   "contrasts_with": [
+    "Lean"
+   ],
+   "related": [
+    "Verification loops",
+    "Reward hacking",
+    "Self-verification",
+    "Agent benchmarks"
+   ]
+  },
+  {
    "id": "token-efficiency",
    "name": "Token efficiency",
    "type": "metric",
@@ -8036,7 +8304,8 @@
     "Intelligence per dollar",
     "Jevons paradox",
     "Beam",
-    "Context management"
+    "Context management",
+    "vLLM"
    ]
   },
   {
@@ -8335,7 +8604,8 @@
     "SWE-bench Verified",
     "Lean",
     "Antigravity",
-    "Formal verification"
+    "Formal verification",
+    "TLA+"
    ]
   },
   {
@@ -8428,6 +8698,31 @@
    ]
   },
   {
+   "id": "vllm",
+   "name": "vLLM",
+   "type": "product",
+   "category": "infrastructure",
+   "aliases": [
+    "vllm"
+   ],
+   "definition": "vLLM is an open-source inference engine for serving language models at high throughput. It matters because the engine is one of the configuration choices that determines serving cost, and because benchmark results increasingly have to name which engine produced them.",
+   "first_seen": "2026-W42",
+   "url": "https://andproe.github.io/trend-reader/terms/vllm.html",
+   "prerequisites": [
+    "KV cache"
+   ],
+   "part_of": [],
+   "contrasts_with": [
+    "SGLang"
+   ],
+   "related": [
+    "Prefill-decode disaggregation",
+    "Quantization",
+    "Token efficiency",
+    "Open weights models"
+   ]
+  },
+  {
    "id": "voice-agents",
    "name": "Voice agents",
    "type": "concept",
@@ -8453,6 +8748,36 @@
     "Refusal behaviour",
     "Gemini 3.8 Flash",
     "Generative video"
+   ]
+  },
+  {
+   "id": "weight-space-programming",
+   "name": "Weight-Space Programming",
+   "type": "technique",
+   "category": "models",
+   "aliases": [
+    "weight space programming",
+    "WSP"
+   ],
+   "definition": "Weight-Space Programming is the practice of having a general-purpose language model read and edit another neural network's raw numerical weights directly, without running an optimiser. It matters because it offers a route into model internals that does not require training, and because the same capability that reads a network can also modify it.",
+   "first_seen": "2026-W45",
+   "url": "https://andproe.github.io/trend-reader/terms/weight-space-programming.html",
+   "prerequisites": [
+    "Open weights models",
+    "Frontier models"
+   ],
+   "part_of": [
+    "Automated alignment research"
+   ],
+   "contrasts_with": [
+    "Fine-tuning"
+   ],
+   "related": [
+    "Reasoning traces",
+    "Lossy self-improvement",
+    "Recursive self-improvement",
+    "Qwen",
+    "Qwen3.8-27B"
    ]
   },
   {
