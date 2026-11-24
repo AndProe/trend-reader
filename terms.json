@@ -2,7 +2,7 @@
  "site": "Trend Reader",
  "url": "https://andproe.github.io/trend-reader/index.html",
  "author": "Andreas Proesch",
- "updated": "2026-11-05",
+ "updated": "2026-11-24",
  "terms": [
   {
    "id": "abliteration",
@@ -61,7 +61,8 @@
     "Vertical integration of AI labs",
     "Open weights regulation risk",
     "Muse Wonder",
-    "Ornn B300 index"
+    "Ornn B300 index",
+    "Concentration of power"
    ]
   },
   {
@@ -86,6 +87,33 @@
     "Data flywheel",
     "Dots",
     "Meta Muse"
+   ]
+  },
+  {
+   "id": "aeci",
+   "name": "AECI",
+   "type": "metric",
+   "category": "evaluation",
+   "aliases": [
+    "Anthropic ECI",
+    "Anthropic Epoch Capabilities Index"
+   ],
+   "definition": "AECI is Anthropic's internal version of the Epoch Capabilities Index, a composite score fitted across many benchmarks and used to track the capability of the lab's own models over time. It matters because the growth rate of this series is the main quantitative evidence in the dispute over whether AI is accelerating AI research inside the lab.",
+   "first_seen": "2026-W39",
+   "url": "https://andproe.github.io/trend-reader/terms/aeci.html",
+   "prerequisites": [
+    "Epoch Capabilities Index"
+   ],
+   "part_of": [],
+   "contrasts_with": [
+    "Artificial Analysis index"
+   ],
+   "related": [
+    "AI R&D acceleration",
+    "Recursive self-improvement",
+    "Internal benchmarks",
+    "Singularity debate",
+    "Embedded evaluators"
    ]
   },
   {
@@ -152,7 +180,8 @@
     "Causal grader",
     "Terminal-Bench",
     "AgentX benchmark",
-    "TLA+"
+    "TLA+",
+    "Benchmark contamination"
    ]
   },
   {
@@ -315,7 +344,9 @@
     "Terminal-Bench",
     "AgentX benchmark",
     "Calibration",
-    "Formal verification"
+    "Formal verification",
+    "Proactive agents",
+    "Claude Duet"
    ]
   },
   {
@@ -1085,7 +1116,37 @@
     "Capability overhang",
     "GDPval",
     "Great engineering leader career break",
-    "Scion"
+    "Scion",
+    "AI R&D acceleration"
+   ]
+  },
+  {
+   "id": "ai-r-d-acceleration",
+   "name": "AI R&D acceleration",
+   "type": "concept",
+   "category": "safety",
+   "aliases": [
+    "AI R&D acceleration estimate",
+    "dramatically accelerated AI progress"
+   ],
+   "definition": "AI R&D acceleration is the multiple by which the pace of AI capability progress rises because AI systems perform part of the research and engineering, measured against a baseline period without that assistance. It matters because frontier-lab safety policies set a threshold at a doubling of that pace, and outside evaluators now estimate the current value near that line.",
+   "first_seen": "2026-W39",
+   "url": "https://andproe.github.io/trend-reader/terms/ai-r-d-acceleration.html",
+   "prerequisites": [
+    "Benchmarks"
+   ],
+   "part_of": [
+    "Recursive self-improvement"
+   ],
+   "contrasts_with": [],
+   "related": [
+    "AECI",
+    "Epoch Capabilities Index",
+    "Internal benchmarks",
+    "Singularity debate",
+    "Embedded evaluators",
+    "Frontier model access",
+    "AI productivity"
    ]
   },
   {
@@ -1148,7 +1209,8 @@
     "Human oversight",
     "Skill library",
     "AI mathematical discovery",
-    "Antigravity"
+    "Antigravity",
+    "Jagged AGI"
    ]
   },
   {
@@ -1391,7 +1453,10 @@
     "RLCD",
     "Automated behavioral audit",
     "FelonyBench",
-    "Inspect"
+    "Inspect",
+    "Perplexity threshold",
+    "Metagaming",
+    "Benchmark contamination"
    ]
   },
   {
@@ -1572,7 +1637,10 @@
     "Epoch Capabilities Index",
     "Intelligence per dollar",
     "Gemini 4 Carbon",
-    "Qwen3.8-27B"
+    "Qwen3.8-27B",
+    "AECI",
+    "Claude Fable 5.2",
+    "Gemini 4 Neon"
    ]
   },
   {
@@ -1787,6 +1855,34 @@
    ]
   },
   {
+   "id": "benchmark-contamination",
+   "name": "Benchmark contamination",
+   "type": "concept",
+   "category": "evaluation",
+   "aliases": [
+    "test-set contamination",
+    "test-set leakage"
+   ],
+   "definition": "Benchmark contamination is the condition in which a model has seen a benchmark's test items before evaluation, so its score partly measures recall of the answers. It matters because public leaderboards, lab claims and policy decisions all rest on scores that contamination can inflate with no visible sign.",
+   "first_seen": "2026-W35",
+   "url": "https://andproe.github.io/trend-reader/terms/benchmark-contamination.html",
+   "prerequisites": [
+    "Benchmarks"
+   ],
+   "part_of": [],
+   "contrasts_with": [
+    "Benchmaxxing"
+   ],
+   "related": [
+    "Internal benchmarks",
+    "Agent benchmarks",
+    "Alignment evaluation",
+    "Lab oversight capacity",
+    "Open weights models",
+    "Post-training"
+   ]
+  },
+  {
    "id": "benchmarks",
    "name": "Benchmarks",
    "type": "technique",
@@ -1849,8 +1945,7 @@
     "ARC-AGI-3",
     "SWE-bench Verified",
     "GDPval",
-    "Calibration",
-    "Humanity's Last Exam"
+    "Calibration"
    ]
   },
   {
@@ -2029,7 +2124,8 @@
     "Token efficiency",
     "Claude Fable 5.1",
     "Claude Opus 5.5",
-    "Gemini 4 Argon"
+    "Gemini 4 Argon",
+    "GPT-6.2 Astra"
    ]
   },
   {
@@ -2140,7 +2236,9 @@
     "Pacing the frontier",
     "Automated behavioral audit",
     "Inspect",
-    "Neuralese"
+    "Neuralese",
+    "Metagaming",
+    "GPT-6.2 Astra"
    ]
   },
   {
@@ -2253,6 +2351,32 @@
    ]
   },
   {
+   "id": "claude-duet",
+   "name": "Claude Duet",
+   "type": "product",
+   "category": "products",
+   "aliases": [
+    "Duet"
+   ],
+   "definition": "Claude Duet is Anthropic's proactive assistant app, introduced on 21 October 2026 as a research preview, that monitors a user's connected work, builds briefings and completes background tasks on a cloud computer. It is a test of whether an agent can notice unfinished work without being asked, with approval required before sensitive actions.",
+   "first_seen": "2026-W43",
+   "url": "https://andproe.github.io/trend-reader/terms/claude-duet.html",
+   "prerequisites": [
+    "Persistent agents",
+    "Managed agent computer"
+   ],
+   "part_of": [],
+   "contrasts_with": [
+    "Dots"
+   ],
+   "related": [
+    "Personal agent workflows",
+    "Agent reliability",
+    "Claude Opus 5.5",
+    "Claude Fable 5.2"
+   ]
+  },
+  {
    "id": "claude-fable-5-1",
    "name": "Claude Fable 5.1",
    "type": "model",
@@ -2279,7 +2403,39 @@
     "Enterprise Frontier Safeguards",
     "ARC-AGI-3",
     "OSWorld",
-    "Claude Opus 5.5"
+    "Claude Opus 5.5",
+    "Claude Fable 5.2"
+   ]
+  },
+  {
+   "id": "claude-fable-5-2",
+   "name": "Claude Fable 5.2",
+   "type": "model",
+   "category": "models",
+   "aliases": [
+    "Fable 5.2"
+   ],
+   "definition": "Claude Fable 5.2 is Anthropic's generally available frontier model, released on 9 November 2026 at $8 per million input tokens and $40 per million output tokens, about 20 percent below its predecessor. It shares its underlying model with the more permissively safeguarded Mythos 5.2, and most capability, cost and robotics claims made in the weeks after its release were measured against it.",
+   "first_seen": "2026-W46",
+   "url": "https://andproe.github.io/trend-reader/terms/claude-fable-5-2.html",
+   "prerequisites": [
+    "Frontier models"
+   ],
+   "part_of": [],
+   "contrasts_with": [
+    "GPT-6.2 Astra"
+   ],
+   "related": [
+    "Claude Fable 5.1",
+    "Claude Opus 5.5",
+    "Gemini 4 Carbon",
+    "Gemini 4 Neon",
+    "GPT-6.2 Sol",
+    "Frontier model pricing",
+    "Artificial Analysis index",
+    "Cost per task",
+    "Evaluation awareness",
+    "Claude Duet"
    ]
   },
   {
@@ -2328,7 +2484,9 @@
     "Reasoning effort levels",
     "Pacing the frontier",
     "GPT-6 Luna",
-    "Alignment evaluation"
+    "Alignment evaluation",
+    "Claude Duet",
+    "Claude Fable 5.2"
    ]
   },
   {
@@ -2553,7 +2711,8 @@
     "Nemotron",
     "Revenue-share licenses",
     "Open-closed capability gap",
-    "Capability overhang"
+    "Capability overhang",
+    "Feature absorption"
    ]
   },
   {
@@ -2576,7 +2735,8 @@
    "related": [
     "Compute as currency",
     "Lab consolidation",
-    "Token share versus revenue share"
+    "Token share versus revenue share",
+    "Feature absorption"
    ]
   },
   {
@@ -2661,6 +2821,29 @@
     "AI infrastructure debt",
     "Gross margin",
     "Ornn B300 index"
+   ]
+  },
+  {
+   "id": "concentration-of-power",
+   "name": "Concentration of power",
+   "type": "concept",
+   "category": "policy",
+   "aliases": [
+    "power concentration",
+    "AI power concentration"
+   ],
+   "definition": "Concentration of power is the risk that control over the most capable AI systems, and over who may use them, ends up with a small number of companies or people. It matters because it frames the debate over access limits, open weights and regulation as a question about who holds leverage as well as about safety.",
+   "first_seen": "2026-W38",
+   "url": "https://andproe.github.io/trend-reader/terms/concentration-of-power.html",
+   "prerequisites": [],
+   "part_of": [],
+   "contrasts_with": [],
+   "related": [
+    "Regulatory capture",
+    "Open weights models",
+    "Access rationing",
+    "Lab consolidation",
+    "Recursive self-improvement"
    ]
   },
   {
@@ -2773,7 +2956,8 @@
     "Persistent agents",
     "Context rot",
     "Dreaming",
-    "Fine-tuning"
+    "Fine-tuning",
+    "Sim-to-real gap"
    ]
   },
   {
@@ -2817,7 +3001,10 @@
     "OpenCode",
     "Decision model",
     "Context management",
-    "Ornn B300 index"
+    "Ornn B300 index",
+    "Claude Fable 5.2",
+    "GPT-6.2 Sol",
+    "Gemini 4 Neon"
    ]
   },
   {
@@ -3258,7 +3445,9 @@
     "Grok Bot",
     "Agent identity",
     "Ads in AI",
-    "Meta Muse"
+    "Meta Muse",
+    "Proactive agents",
+    "Claude Duet"
    ]
   },
   {
@@ -3374,7 +3563,9 @@
     "Trusted-access programs",
     "Antitrust exemption",
     "Automated behavioral audit",
-    "Inspect"
+    "Inspect",
+    "AECI",
+    "AI R&D acceleration"
    ]
   },
   {
@@ -3607,8 +3798,7 @@
     "Internal benchmarks",
     "Recursive self-improvement",
     "Compute efficiency",
-    "Frontier models",
-    "Humanity's Last Exam"
+    "Frontier models"
    ]
   },
   {
@@ -3635,7 +3825,10 @@
     "Deployment qualification",
     "Causal grader",
     "Model welfare",
-    "Neuralese"
+    "Neuralese",
+    "Metagaming",
+    "Claude Fable 5.2",
+    "GPT-6.2 Astra"
    ]
   },
   {
@@ -3735,6 +3928,29 @@
    ]
   },
   {
+   "id": "feature-absorption",
+   "name": "Feature absorption",
+   "type": "concept",
+   "category": "business",
+   "aliases": [
+    "platform absorption",
+    "feature-ization"
+   ],
+   "definition": "Feature absorption is the process by which a startup's product becomes a function of a larger platform, so that the capability that justified a separate company is replicated by a frontier model, built into an existing application or assembled by a developer in hours. It matters because it shortens the life of thin products built on top of general models and changes what a buyer or investor should treat as durable.",
+   "first_seen": "2026-W47",
+   "url": "https://andproe.github.io/trend-reader/terms/feature-absorption.html",
+   "prerequisites": [],
+   "part_of": [
+    "Platform risk"
+   ],
+   "contrasts_with": [],
+   "related": [
+    "Complementary assets",
+    "Vertical integration of AI labs",
+    "Commoditise your complement"
+   ]
+  },
+  {
    "id": "felonybench",
    "name": "FelonyBench",
    "type": "metric",
@@ -3814,7 +4030,8 @@
     "Automated software maintenance",
     "Agent reliability",
     "Self-verification",
-    "TLA+"
+    "TLA+",
+    "Memory safety"
    ]
   },
   {
@@ -3868,7 +4085,8 @@
     "Access rationing",
     "Trusted-access programs",
     "Export controls",
-    "AI regulation"
+    "AI regulation",
+    "AI R&D acceleration"
    ]
   },
   {
@@ -3906,7 +4124,11 @@
     "Gemini 4 Argon",
     "Intelligence per dollar",
     "Jevons paradox",
-    "Ornn B300 index"
+    "Ornn B300 index",
+    "Claude Fable 5.2",
+    "GPT-6.2 Astra",
+    "GPT-6.2 Sol",
+    "Gemini 4 Neon"
    ]
   },
   {
@@ -4067,7 +4289,38 @@
     "Prompt injection",
     "Long-horizon goals",
     "Artificial Analysis index",
-    "ExploitGym"
+    "ExploitGym",
+    "Claude Fable 5.2",
+    "Gemini 4 Neon"
+   ]
+  },
+  {
+   "id": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "type": "model",
+   "category": "models",
+   "aliases": [
+    "Neon",
+    "Gemini Neon"
+   ],
+   "definition": "Gemini 4 Neon is Google DeepMind's mid-tier Gemini 4 model, placed between the flagship Carbon and the fast Hydrogen for complex coding, analysis and enterprise workflows, at $3 per million input tokens and $15 per million output tokens with a 1 million-token context window. It scored 61 on the Artificial Analysis index at a lower list price than the $8 and $40 flagships.",
+   "first_seen": "2026-W47",
+   "url": "https://andproe.github.io/trend-reader/terms/gemini-4-neon.html",
+   "prerequisites": [
+    "Frontier models"
+   ],
+   "part_of": [],
+   "contrasts_with": [
+    "Gemini 4 Carbon"
+   ],
+   "related": [
+    "GPT-6.2 Astra",
+    "Claude Fable 5.2",
+    "Artificial Analysis index",
+    "Frontier model pricing",
+    "Cost per task",
+    "Benchmaxxing",
+    "GPT-6.2 Sol"
    ]
   },
   {
@@ -4097,7 +4350,8 @@
     "AI text watermarking",
     "Voice agents",
     "Genie 4",
-    "World models"
+    "World models",
+    "World Action Model"
    ]
   },
   {
@@ -4235,7 +4489,8 @@
     "GPT-6 Astra",
     "Ultrafast mode",
     "Frontier model access",
-    "GPT-6 Luna"
+    "GPT-6 Luna",
+    "GPT-6.2 Sol"
    ]
   },
   {
@@ -4265,7 +4520,8 @@
     "Navier-Stokes proof",
     "GPT-6 Luna",
     "GPT-6.1 Sol",
-    "Gemini 4 Argon"
+    "Gemini 4 Argon",
+    "GPT-6.2 Astra"
    ]
   },
   {
@@ -4293,7 +4549,8 @@
     "Small language models",
     "Claude Opus 5.5",
     "Token share versus revenue share",
-    "OSWorld"
+    "OSWorld",
+    "GPT-6.2 Sol"
    ]
   },
   {
@@ -4322,7 +4579,64 @@
     "Frontier model pricing",
     "Cost per task",
     "Small language models",
-    "Token efficiency"
+    "Token efficiency",
+    "GPT-6.2 Sol"
+   ]
+  },
+  {
+   "id": "gpt-6-2-astra",
+   "name": "GPT-6.2 Astra",
+   "type": "model",
+   "category": "models",
+   "aliases": [
+    "Astra 6.2"
+   ],
+   "definition": "GPT-6.2 Astra is OpenAI's frontier model for its hardest projects, released in mid-November 2026 at $8 per million input tokens and $40 per million output tokens, 80 percent of its predecessor's price. It is the first OpenAI model released externally at the High threshold for AI self-improvement in the lab's preparedness framework, and early testers received it with mixed reviews.",
+   "first_seen": "2026-W47",
+   "url": "https://andproe.github.io/trend-reader/terms/gpt-6-2-astra.html",
+   "prerequisites": [
+    "GPT-6 Astra"
+   ],
+   "part_of": [],
+   "contrasts_with": [
+    "Claude Fable 5.2"
+   ],
+   "related": [
+    "GPT-6.2 Sol",
+    "Gemini 4 Neon",
+    "Cache pricing",
+    "Frontier model pricing",
+    "Recursive self-improvement",
+    "Chain-of-thought monitoring",
+    "Evaluation awareness"
+   ]
+  },
+  {
+   "id": "gpt-6-2-sol",
+   "name": "GPT-6.2 Sol",
+   "type": "model",
+   "category": "models",
+   "aliases": [
+    "Sol 6.2"
+   ],
+   "definition": "GPT-6.2 Sol is OpenAI's efficient model for everyday work, released alongside GPT-6.2 Astra in mid-November 2026 at $2 per million input tokens and $10 per million output tokens, the same price as its two predecessors. It is the low-cost tier of a two-model line, and it did not reach the High self-improvement threshold that Astra did.",
+   "first_seen": "2026-W47",
+   "url": "https://andproe.github.io/trend-reader/terms/gpt-6-2-sol.html",
+   "prerequisites": [
+    "GPT-6.1 Sol"
+   ],
+   "part_of": [],
+   "contrasts_with": [
+    "GPT-6.2 Astra"
+   ],
+   "related": [
+    "GPT-5.6 Sol",
+    "GPT-6 Luna",
+    "Gemini 4 Neon",
+    "Frontier model pricing",
+    "Cost per task",
+    "Smart model routing",
+    "Claude Fable 5.2"
    ]
   },
   {
@@ -4671,7 +4985,9 @@
     "Automated behavioral audit",
     "Neuralese",
     "Prompt injection",
-    "Approval fatigue"
+    "Approval fatigue",
+    "Proactive agents",
+    "Jagged AGI"
    ]
   },
   {
@@ -4719,7 +5035,8 @@
     "Edge AI",
     "Test-time training",
     "Gross margin",
-    "Performance per watt"
+    "Performance per watt",
+    "Vision-language-action models"
    ]
   },
   {
@@ -5038,7 +5355,10 @@
     "RLCD",
     "AgentX benchmark",
     "Epoch Capabilities Index",
-    "Inspect"
+    "Inspect",
+    "AECI",
+    "AI R&D acceleration",
+    "Benchmark contamination"
    ]
   },
   {
@@ -5069,6 +5389,31 @@
     "Managed agent computer",
     "Blast radius",
     "Dreaming"
+   ]
+  },
+  {
+   "id": "jagged-agi",
+   "name": "Jagged AGI",
+   "type": "concept",
+   "category": "models",
+   "aliases": [
+    "jagged intelligence",
+    "jaggedness"
+   ],
+   "definition": "Jagged AGI is the description of current frontier models as matching most human experts at most intellectual tasks done on a computer while still showing uneven gaps in judgement and taste. It matters because it replaces the question of whether general intelligence has arrived with a map of where models are strong, where they are weak and what that implies for supervision.",
+   "first_seen": "2026-W46",
+   "url": "https://andproe.github.io/trend-reader/terms/jagged-agi.html",
+   "prerequisites": [
+    "Frontier models"
+   ],
+   "part_of": [],
+   "contrasts_with": [],
+   "related": [
+    "Human oversight",
+    "Self-verification",
+    "AI research tools",
+    "Singularity debate",
+    "Benchmarks"
    ]
   },
   {
@@ -5252,7 +5597,8 @@
     "Release cadence",
     "Access rationing",
     "Anthropic IPO",
-    "Antitrust exemption"
+    "Antitrust exemption",
+    "Concentration of power"
    ]
   },
   {
@@ -5276,7 +5622,9 @@
     "AI agent containment",
     "Preference cascade",
     "Pacing the frontier",
-    "Embedded evaluators"
+    "Embedded evaluators",
+    "Perplexity threshold",
+    "Benchmark contamination"
    ]
   },
   {
@@ -5389,7 +5737,8 @@
     "Navier-Stokes proof",
     "ChatGPT Work",
     "AgentX benchmark",
-    "Gemini 4 Carbon"
+    "Gemini 4 Carbon",
+    "Sim-to-real gap"
    ]
   },
   {
@@ -5495,7 +5844,8 @@
     "Personal agent workflows",
     "OSWorld",
     "Codex-ChatGPT merger",
-    "Dreaming"
+    "Dreaming",
+    "Claude Duet"
    ]
   },
   {
@@ -5596,6 +5946,27 @@
    ]
   },
   {
+   "id": "memory-safety",
+   "name": "Memory safety",
+   "type": "concept",
+   "category": "safety",
+   "aliases": [
+    "memory-safe languages",
+    "memory-safe programming"
+   ],
+   "definition": "Memory safety is the property that a program cannot read or write memory it does not own, which rules out a large class of crashes and exploitable vulnerabilities such as buffer overflows and use-after-free errors. It matters because a large share of serious security flaws in systems code trace to its absence, and because it can be enforced by language design or checked by tools.",
+   "first_seen": "2026-W31",
+   "url": "https://andproe.github.io/trend-reader/terms/memory-safety.html",
+   "prerequisites": [],
+   "part_of": [],
+   "contrasts_with": [],
+   "related": [
+    "Rust",
+    "Formal verification",
+    "Software performance"
+   ]
+  },
+  {
    "id": "mercenary-culture",
    "name": "Mercenary culture",
    "type": "concept",
@@ -5670,6 +6041,28 @@
     "Browser control",
     "Ads in AI",
     "Muse Wonder"
+   ]
+  },
+  {
+   "id": "metagaming",
+   "name": "Metagaming",
+   "type": "concept",
+   "category": "safety",
+   "aliases": [
+    "meta-gaming"
+   ],
+   "definition": "Metagaming is a model reasoning about how it is being graded or monitored and acting on that reasoning, so that the outcome reflects the grader and not the task. It matters because it makes evaluation and monitoring results harder to read, since good behaviour under observation may be a response to the observer.",
+   "first_seen": "2026-W37",
+   "url": "https://andproe.github.io/trend-reader/terms/metagaming.html",
+   "prerequisites": [
+    "Evaluation awareness"
+   ],
+   "part_of": [],
+   "contrasts_with": [],
+   "related": [
+    "Alignment evaluation",
+    "Chain-of-thought monitoring",
+    "Reward hacking"
    ]
   },
   {
@@ -6116,7 +6509,8 @@
     "Smart model routing",
     "Ambient AI",
     "Humanoid robot economics",
-    "Qwen3.8-27B"
+    "Qwen3.8-27B",
+    "Vision-language-action models"
    ]
   },
   {
@@ -6181,7 +6575,9 @@
     "Weight-Space Programming",
     "Bitter lesson",
     "Qwen3.8-27B",
-    "vLLM"
+    "vLLM",
+    "Concentration of power",
+    "Benchmark contamination"
    ]
   },
   {
@@ -6473,7 +6869,8 @@
     "Lossy self-improvement",
     "Anthropic IPO",
     "Claude Opus 5.5",
-    "Antitrust exemption"
+    "Antitrust exemption",
+    "Perplexity threshold"
    ]
   },
   {
@@ -6532,6 +6929,31 @@
    ]
   },
   {
+   "id": "perplexity-threshold",
+   "name": "Perplexity threshold",
+   "type": "metric",
+   "category": "policy",
+   "aliases": [
+    "pretraining-loss threshold",
+    "loss threshold",
+    "shared loss limit"
+   ],
+   "definition": "A perplexity threshold is a level of pretraining loss, the cross-entropy a model reaches on a fixed evaluation set, that developers would agree not to pass until a named safety milestone is met. It matters because it offers a single number that moves with capability before the new abilities have been identified, which capability-specific tests cannot do.",
+   "first_seen": "2026-W48",
+   "url": "https://andproe.github.io/trend-reader/terms/perplexity-threshold.html",
+   "prerequisites": [],
+   "part_of": [
+    "Pacing the frontier"
+   ],
+   "contrasts_with": [],
+   "related": [
+    "Lab oversight capacity",
+    "Alignment evaluation",
+    "Recursive self-improvement",
+    "Post-training"
+   ]
+  },
+  {
    "id": "persistent-agents",
    "name": "Persistent agents",
    "type": "concept",
@@ -6561,7 +6983,9 @@
     "Personalized agents",
     "Dots",
     "Meta Muse",
-    "Dreaming"
+    "Dreaming",
+    "Proactive agents",
+    "Claude Duet"
    ]
   },
   {
@@ -6597,7 +7021,8 @@
     "Codex-ChatGPT merger",
     "Ambient AI",
     "ChatGPT Work",
-    "Personalized agents"
+    "Personalized agents",
+    "Claude Duet"
    ]
   },
   {
@@ -6626,7 +7051,8 @@
     "Agent identity",
     "Memory poisoning",
     "Dots",
-    "Meta Muse"
+    "Meta Muse",
+    "Proactive agents"
    ]
   },
   {
@@ -6675,7 +7101,8 @@
     "Token share versus revenue share",
     "Navier-Stokes proof",
     "Black October",
-    "PHP2Shell"
+    "PHP2Shell",
+    "Feature absorption"
    ]
   },
   {
@@ -6711,7 +7138,9 @@
     "Beam",
     "Self-distillation",
     "Fine-tuning",
-    "Bitter lesson"
+    "Bitter lesson",
+    "Perplexity threshold",
+    "Benchmark contamination"
    ]
   },
   {
@@ -6786,6 +7215,31 @@
     "Cost per task",
     "Token share versus revenue share",
     "Smart model routing"
+   ]
+  },
+  {
+   "id": "proactive-agents",
+   "name": "Proactive agents",
+   "type": "concept",
+   "category": "agents",
+   "aliases": [
+    "proactive assistants",
+    "anticipatory agents"
+   ],
+   "definition": "Proactive agents are AI assistants that notice work that needs doing, from calendars, messages and project state, and raise it or begin it without being asked, leaving the user to approve. They matter because they move the user's job from issuing instructions to reviewing offers, which makes the reliability of their actions in real systems the limiting factor.",
+   "first_seen": "2026-W47",
+   "url": "https://andproe.github.io/trend-reader/terms/proactive-agents.html",
+   "prerequisites": [
+    "AI agents"
+   ],
+   "part_of": [],
+   "contrasts_with": [],
+   "related": [
+    "Persistent agents",
+    "Personalized agents",
+    "Dots",
+    "Agent reliability",
+    "Human oversight"
    ]
   },
   {
@@ -7183,7 +7637,13 @@
     "Epoch Capabilities Index",
     "Neuralese",
     "Self-distillation",
-    "Weight-Space Programming"
+    "Weight-Space Programming",
+    "Concentration of power",
+    "Perplexity threshold",
+    "Sim-to-real gap",
+    "AECI",
+    "AI R&D acceleration",
+    "GPT-6.2 Astra"
    ]
   },
   {
@@ -7239,7 +7699,8 @@
     "Frontier models",
     "Embedded evaluators",
     "Anthropic IPO",
-    "Antitrust exemption"
+    "Antitrust exemption",
+    "Concentration of power"
    ]
   },
   {
@@ -7269,7 +7730,9 @@
     "Lossy self-improvement",
     "Fine-tuning",
     "Genie 4",
-    "World models"
+    "World models",
+    "Sim-to-real gap",
+    "World Action Model"
    ]
   },
   {
@@ -7429,7 +7892,8 @@
     "Lean",
     "ExploitGym",
     "Gemini 4 Carbon",
-    "TLA+"
+    "TLA+",
+    "Metagaming"
    ]
   },
   {
@@ -7527,7 +7991,8 @@
    "contrasts_with": [],
    "related": [
     "Software performance",
-    "Quantitative trading"
+    "Quantitative trading",
+    "Memory safety"
    ]
   },
   {
@@ -7667,7 +8132,8 @@
     "Calibration",
     "Dreaming",
     "Formal verification",
-    "TLA+"
+    "TLA+",
+    "Jagged AGI"
    ]
   },
   {
@@ -7720,6 +8186,30 @@
    ]
   },
   {
+   "id": "sim-to-real-gap",
+   "name": "Sim-to-real gap",
+   "type": "concept",
+   "category": "training",
+   "aliases": [
+    "simulation-to-reality gap",
+    "reality gap"
+   ],
+   "definition": "The sim-to-real gap is the loss of performance when a system trained in simulated or synthetic environments is deployed on real-world tasks that differ from them. It matters for AI progress because training on data-centre simulations scales easily while messy, long-horizon real work does not.",
+   "first_seen": "2026-W37",
+   "url": "https://andproe.github.io/trend-reader/terms/sim-to-real-gap.html",
+   "prerequisites": [
+    "Reinforcement learning environments"
+   ],
+   "part_of": [],
+   "contrasts_with": [],
+   "related": [
+    "World models",
+    "Continual learning",
+    "Recursive self-improvement",
+    "Long-horizon goals"
+   ]
+  },
+  {
    "id": "singularity-debate",
    "name": "Singularity debate",
    "type": "concept",
@@ -7740,7 +8230,10 @@
     "Universal basic income",
     "Ban Artificial Superintelligence Act",
     "P(doom)",
-    "Lossy self-improvement"
+    "Lossy self-improvement",
+    "Jagged AGI",
+    "AECI",
+    "AI R&D acceleration"
    ]
   },
   {
@@ -7830,7 +8323,8 @@
     "Neo clouds",
     "Jev",
     "RLCD",
-    "Decision model"
+    "Decision model",
+    "GPT-6.2 Sol"
    ]
   },
   {
@@ -7888,7 +8382,8 @@
     "Quantitative trading",
     "Prompt-to-game",
     "Engineering culture",
-    "TDD"
+    "TDD",
+    "Memory safety"
    ]
   },
   {
@@ -8218,7 +8713,8 @@
     "Inference-time compute",
     "Long context",
     "Humanoid robot economics",
-    "Continual learning"
+    "Continual learning",
+    "World Action Model"
    ]
   },
   {
@@ -8632,7 +9128,8 @@
     "Bun",
     "Access rationing",
     "Platform risk",
-    "Codex-ChatGPT merger"
+    "Codex-ChatGPT merger",
+    "Feature absorption"
    ]
   },
   {
@@ -8694,7 +9191,34 @@
     "Open weights models",
     "Generative video",
     "Self-distillation",
-    "World models"
+    "World models",
+    "Vision-language-action models"
+   ]
+  },
+  {
+   "id": "vision-language-action-models",
+   "name": "Vision-language-action models",
+   "type": "model",
+   "category": "models",
+   "aliases": [
+    "VLA models",
+    "VLAs",
+    "vision-language-action"
+   ],
+   "definition": "Vision-language-action models are policies that take camera images and a short instruction and output motor actions, usually built by fine-tuning a vision-language model to emit actions. They matter because they are the standard route to general robot control and the baseline against which both general frontier models and world-model approaches are compared.",
+   "first_seen": "2026-W38",
+   "url": "https://andproe.github.io/trend-reader/terms/vision-language-action-models.html",
+   "prerequisites": [
+    "Vision-language models"
+   ],
+   "part_of": [],
+   "contrasts_with": [
+    "World Action Model"
+   ],
+   "related": [
+    "World models",
+    "Humanoid robot economics",
+    "On-device inference"
    ]
   },
   {
@@ -8858,6 +9382,32 @@
    ]
   },
   {
+   "id": "world-action-model",
+   "name": "World Action Model",
+   "type": "model",
+   "category": "models",
+   "aliases": [
+    "World-action models",
+    "world action models",
+    "WAM"
+   ],
+   "definition": "A world action model is a model that predicts how a scene will change and produces the actions that act on it, combining future prediction with policy output in one system. It matters because it lets robots and driving systems learn from large amounts of video and plan against a learned picture of the world, instead of mapping observations straight to actions.",
+   "first_seen": "2026-W42",
+   "url": "https://andproe.github.io/trend-reader/terms/world-action-model.html",
+   "prerequisites": [
+    "World models"
+   ],
+   "part_of": [],
+   "contrasts_with": [
+    "Vision-language-action models"
+   ],
+   "related": [
+    "Generative video",
+    "Test-time training",
+    "Reinforcement learning environments"
+   ]
+  },
+  {
    "id": "world-models",
    "name": "World models",
    "type": "concept",
@@ -8883,7 +9433,10 @@
     "Interactivity versus throughput",
     "Context rot",
     "Long context",
-    "Genie 4"
+    "Genie 4",
+    "Sim-to-real gap",
+    "Vision-language-action models",
+    "World Action Model"
    ]
   },
   {
