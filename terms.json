@@ -2,7 +2,7 @@
  "site": "Trend Reader",
  "url": "https://andproe.github.io/trend-reader/index.html",
  "author": "Andreas Proesch",
- "updated": "2026-11-24",
+ "updated": "2026-11-30",
  "terms": [
   {
    "id": "abliteration",
@@ -181,7 +181,9 @@
     "Terminal-Bench",
     "AgentX benchmark",
     "TLA+",
-    "Benchmark contamination"
+    "Benchmark contamination",
+    "Time horizon",
+    "Verifiable versus open-ended tasks"
    ]
   },
   {
@@ -604,7 +606,8 @@
     "Wiki incident",
     "Package registry",
     "Congressional inquiry",
-    "Blast radius"
+    "Blast radius",
+    "Safety cases"
    ]
   },
   {
@@ -1146,7 +1149,10 @@
     "Singularity debate",
     "Embedded evaluators",
     "Frontier model access",
-    "AI productivity"
+    "AI productivity",
+    "Pretraining loss",
+    "Time horizon",
+    "Software-only singularity"
    ]
   },
   {
@@ -1183,7 +1189,8 @@
     "Model welfare",
     "Influence operations",
     "MATCH Act",
-    "Public benefit fund"
+    "Public benefit fund",
+    "Remote access rule"
    ]
   },
   {
@@ -1456,7 +1463,8 @@
     "Inspect",
     "Perplexity threshold",
     "Metagaming",
-    "Benchmark contamination"
+    "Benchmark contamination",
+    "Safety cases"
    ]
   },
   {
@@ -2292,7 +2300,8 @@
     "Open-closed capability gap",
     "CUDA moat",
     "MATCH Act",
-    "Hybrid bonding"
+    "Hybrid bonding",
+    "Remote access rule"
    ]
   },
   {
@@ -2791,7 +2800,9 @@
     "Epoch Capabilities Index",
     "Jevons paradox",
     "Hybrid bonding",
-    "Bitter lesson"
+    "Bitter lesson",
+    "Pretraining loss",
+    "Software-only singularity"
    ]
   },
   {
@@ -2957,7 +2968,8 @@
     "Context rot",
     "Dreaming",
     "Fine-tuning",
-    "Sim-to-real gap"
+    "Sim-to-real gap",
+    "Software-only singularity"
    ]
   },
   {
@@ -3386,7 +3398,8 @@
     "Cost per task",
     "Agent reliability",
     "Causal grader",
-    "SynthID"
+    "SynthID",
+    "Safety cases"
    ]
   },
   {
@@ -3565,7 +3578,8 @@
     "Automated behavioral audit",
     "Inspect",
     "AECI",
-    "AI R&D acceleration"
+    "AI R&D acceleration",
+    "Safety cases"
    ]
   },
   {
@@ -3902,7 +3916,8 @@
     "Access rationing",
     "Frontier model access",
     "Sovereign AI models",
-    "MATCH Act"
+    "MATCH Act",
+    "Remote access rule"
    ]
   },
   {
@@ -4666,7 +4681,8 @@
     "MATCH Act",
     "Compute futures",
     "Hybrid bonding",
-    "Ornn B300 index"
+    "Ornn B300 index",
+    "Remote access rule"
    ]
   },
   {
@@ -5738,7 +5754,8 @@
     "ChatGPT Work",
     "AgentX benchmark",
     "Gemini 4 Carbon",
-    "Sim-to-real gap"
+    "Sim-to-real gap",
+    "Time horizon"
    ]
   },
   {
@@ -6357,7 +6374,8 @@
     "Vendor financing",
     "Smart model routing",
     "ClusterMAX",
-    "Compute futures"
+    "Compute futures",
+    "Remote access rule"
    ]
   },
   {
@@ -6870,7 +6888,9 @@
     "Anthropic IPO",
     "Claude Opus 5.5",
     "Antitrust exemption",
-    "Perplexity threshold"
+    "Perplexity threshold",
+    "Software-only singularity",
+    "Safety cases"
    ]
   },
   {
@@ -6950,7 +6970,8 @@
     "Lab oversight capacity",
     "Alignment evaluation",
     "Recursive self-improvement",
-    "Post-training"
+    "Post-training",
+    "Pretraining loss"
    ]
   },
   {
@@ -7140,7 +7161,8 @@
     "Fine-tuning",
     "Bitter lesson",
     "Perplexity threshold",
-    "Benchmark contamination"
+    "Benchmark contamination",
+    "Pretraining loss"
    ]
   },
   {
@@ -7194,6 +7216,32 @@
     "CUDA moat",
     "SGLang",
     "vLLM"
+   ]
+  },
+  {
+   "id": "pretraining-loss",
+   "name": "Pretraining loss",
+   "type": "metric",
+   "category": "training",
+   "aliases": [
+    "pre-training loss",
+    "pretraining perplexity",
+    "base-model loss"
+   ],
+   "definition": "Pretraining loss is the prediction error of a base model on held-out text, usually reported as cross-entropy or log-perplexity. It falls as models improve during the first training stage, and it is argued over as a leading indicator of capability that moves before specific abilities are measured.",
+   "first_seen": "2026-W42",
+   "url": "https://andproe.github.io/trend-reader/terms/pretraining-loss.html",
+   "prerequisites": [],
+   "part_of": [],
+   "contrasts_with": [
+    "Benchmarks"
+   ],
+   "related": [
+    "Perplexity threshold",
+    "AI R&D acceleration",
+    "Post-training",
+    "Compute efficiency",
+    "Recurrent depth"
    ]
   },
   {
@@ -7602,7 +7650,8 @@
     "GPT-6 Astra",
     "Inference-time compute",
     "Reasoning tokens",
-    "Bitter lesson"
+    "Bitter lesson",
+    "Pretraining loss"
    ]
   },
   {
@@ -7643,7 +7692,9 @@
     "Sim-to-real gap",
     "AECI",
     "AI R&D acceleration",
-    "GPT-6.2 Astra"
+    "GPT-6.2 Astra",
+    "Software-only singularity",
+    "Verifiable versus open-ended tasks"
    ]
   },
   {
@@ -7732,7 +7783,8 @@
     "Genie 4",
     "World models",
     "Sim-to-real gap",
-    "World Action Model"
+    "World Action Model",
+    "Verifiable versus open-ended tasks"
    ]
   },
   {
@@ -7759,6 +7811,33 @@
     "AI regulation",
     "Gemini 3.7 Flash",
     "RL data industry"
+   ]
+  },
+  {
+   "id": "remote-access-rule",
+   "name": "Remote access rule",
+   "type": "event",
+   "category": "policy",
+   "aliases": [
+    "remote access interim final rule",
+    "rental compute rule",
+    "cloud remote access rule"
+   ],
+   "definition": "The remote access rule is a United States export control measure of November 2026 that requires licences for supplying advanced chips to data centres abroad that give Chinese companies large amounts of remote compute. It extends controls from the shipment of hardware to the rental of it, and its effect depends on licensing practice and enforcement.",
+   "first_seen": "2026-W47",
+   "url": "https://andproe.github.io/trend-reader/terms/remote-access-rule.html",
+   "prerequisites": [
+    "Export controls"
+   ],
+   "part_of": [
+    "Export controls"
+   ],
+   "contrasts_with": [],
+   "related": [
+    "GPU access",
+    "Neo clouds",
+    "Chinese AI chips",
+    "AI regulation"
    ]
   },
   {
@@ -7993,6 +8072,29 @@
     "Software performance",
     "Quantitative trading",
     "Memory safety"
+   ]
+  },
+  {
+   "id": "safety-cases",
+   "name": "Safety cases",
+   "type": "technique",
+   "category": "safety",
+   "aliases": [
+    "safety case"
+   ],
+   "definition": "A safety case is a structured, evidence-based argument that a system is acceptably safe for a stated use, as practised in aviation, nuclear power and other safety-critical industries. Applied to frontier AI it asks the developer to set out the risks, the safeguards and the evidence before training or release proceeds.",
+   "first_seen": "2026-W40",
+   "url": "https://andproe.github.io/trend-reader/terms/safety-cases.html",
+   "prerequisites": [
+    "Alignment evaluation"
+   ],
+   "part_of": [],
+   "contrasts_with": [],
+   "related": [
+    "Embedded evaluators",
+    "Pacing the frontier",
+    "Deployment qualification",
+    "AI agent containment"
    ]
   },
   {
@@ -8233,7 +8335,8 @@
     "Lossy self-improvement",
     "Jagged AGI",
     "AECI",
-    "AI R&D acceleration"
+    "AI R&D acceleration",
+    "Software-only singularity"
    ]
   },
   {
@@ -8384,6 +8487,32 @@
     "Engineering culture",
     "TDD",
     "Memory safety"
+   ]
+  },
+  {
+   "id": "software-only-singularity",
+   "name": "Software-only singularity",
+   "type": "concept",
+   "category": "training",
+   "aliases": [
+    "software intelligence explosion",
+    "software-only intelligence explosion"
+   ],
+   "definition": "A software-only singularity is a feedback loop in which AI systems improve AI quickly enough to keep accelerating on a roughly fixed stock of compute and data. Whether it can occur separates forecasts of a bounded speed-up in research from forecasts of runaway progress.",
+   "first_seen": "2026-W46",
+   "url": "https://andproe.github.io/trend-reader/terms/software-only-singularity.html",
+   "prerequisites": [
+    "Recursive self-improvement"
+   ],
+   "part_of": [
+    "Singularity debate"
+   ],
+   "contrasts_with": [],
+   "related": [
+    "AI R&D acceleration",
+    "Compute efficiency",
+    "Continual learning",
+    "Pacing the frontier"
    ]
   },
   {
@@ -8745,6 +8874,31 @@
    ]
   },
   {
+   "id": "time-horizon",
+   "name": "Time horizon",
+   "type": "metric",
+   "category": "evaluation",
+   "aliases": [
+    "time horizons",
+    "task horizon",
+    "task horizons"
+   ],
+   "definition": "A time horizon is the length of task, measured in the time a skilled human would need, that a model completes at a stated success rate. It expresses agent capability in working time, so its doubling rate is used to extrapolate how long a job an agent could take on.",
+   "first_seen": "2026-W47",
+   "url": "https://andproe.github.io/trend-reader/terms/time-horizon.html",
+   "prerequisites": [
+    "Agent benchmarks"
+   ],
+   "part_of": [],
+   "contrasts_with": [],
+   "related": [
+    "AI R&D acceleration",
+    "Long-horizon goals",
+    "Epoch Capabilities Index",
+    "Benchmarks"
+   ]
+  },
+  {
    "id": "tla",
    "name": "TLA+",
    "type": "product",
@@ -9071,6 +9225,31 @@
     "CUDA moat",
     "Maia 300",
     "Hybrid bonding"
+   ]
+  },
+  {
+   "id": "verifiable-versus-open-ended-tasks",
+   "name": "Verifiable versus open-ended tasks",
+   "type": "concept",
+   "category": "evaluation",
+   "aliases": [
+    "verifiable tasks",
+    "open-ended tasks",
+    "verifiability gap"
+   ],
+   "definition": "The split between verifiable and open-ended tasks separates work whose result can be checked cheaply and automatically from long, loosely specified work that needs judgement to assess. AI systems advance faster on the first kind, so results there can overstate what they will do on the second.",
+   "first_seen": "2026-W46",
+   "url": "https://andproe.github.io/trend-reader/terms/verifiable-versus-open-ended-tasks.html",
+   "prerequisites": [
+    "Benchmarks"
+   ],
+   "part_of": [],
+   "contrasts_with": [],
+   "related": [
+    "Agent benchmarks",
+    "Reinforcement learning environments",
+    "Recursive self-improvement",
+    "AI mathematical discovery"
    ]
   },
   {
